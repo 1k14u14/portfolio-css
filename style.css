@@ -88,14 +88,11 @@ main section {
   height: 100%;
   width: auto;
   scroll-snap-align: start;
+  padding-top: 50px;
 }
 
-main section:nth-child(even) {
+main section {
   background-color: var(--primary-color);
-}
-
-main section:nth-child(odd) {
-  background-color: var(--secondary-color);
 }
 
 main #section1 {
@@ -122,8 +119,8 @@ main #section1 .headline {
 }
 
 main #section1 .headline .headline-text {
-  flex: 1;
-  padding: 0 200px;
+  flex: 3;
+  padding-left: 200px;
 }
 
 main #section1 .headline .headline-text h1 {
@@ -134,11 +131,23 @@ main #section1 .headline .headline-text h3 {
   font-size: 1.5rem;
 }
 
+main #section1 .headline .bgimage {
+  flex: 2;
+  background-color: var(--third-color);
+  box-shadow:
+    -20px 10px 0 var(--text-color),
+    7px -7px 0 10px var(--secondary-color);
+}
+
+main #section1 .headline .bgimage img {
+  width: 100%;
+}
+
 main #section1 .headline .social {
   flex: 1;
   align-self: start;
   text-align: right;
-  padding: 30px;
+  padding-right: 30px;
 }
 
 main #section1 .headline .social a {
@@ -155,33 +164,189 @@ main #section1 .headline .resume a {
 main #section1 .headline .resume a div {
   padding: 10px;
   margin-top: 10px;
-  margin-right: 5px;
-  border-radius: 5px;
+  margin-right: 15px;
   box-shadow: 0 0 0 1px var(--text-color);
+}
+
+main #section1 .headline .resume a .contact {
+  background-color: var(--third-color);
+  color: var(--primary-color);
+  box-shadow: none;
 }
 
 main #section2 {
   display: flex;
-  align-items: center;
+  /* align-items: center; */
 }
 
 main #section2 .about {
-  padding: 0 150px;
+  padding-left: 150px;
+  flex: 1;
 }
 
-main #section2 .about h1 {
-  padding-left: 20px;
-  margin-bottom: 70px;
+main #section2 .about h2 {
+  margin-bottom: 30px;
   font-size: 2rem;
-  box-shadow: 3px 3px 0 1px var(--third-color);
-  background-color: var(--secondary-color);
-  color: var(--primary-color);
+  color: var(--text-color);
 }
 
 main #section2 .about p {
   font-size: 1.2rem;
+  text-align: justify;
+  width: 100%;
 }
 
-main #section2 figure {
-  align-self: flex-end;
+main #section2 .about a div {
+  padding: 10px;
+  margin-top: 10px;
+  width: 120px;
+  /* box-shadow: 0 0 0 1px var(--text-color); */
+  background-color: var(--third-color);
+  color: var(--primary-color);
+  cursor: pointer;
+}
+
+main #section2 .service {
+  flex: 1;
+  align-self: center;
+  text-align: center;
+  border: 3px solid var(--third-color);
+  margin: 0 200px;
+}
+
+main #section2 .service .service-item {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+main #section2 .service .service-item figure {
+  margin: 28px;
+}
+
+main #section3 {
+  text-align: center;
+}
+
+main #section3 .skill-title h2 {
+  font-size: 2rem;
+}
+
+main #section3 .skill-form {
+  width: 100%;
+  height: 80%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 30px;
+}
+
+main #section3 .skill-form .skill-items {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  width: 80%;
+  height: auto;
+}
+
+main #section3 .skill-form .skill-items figure {
+  padding: 20px;
+  width: 250px;
+}
+
+main #section4 .project-title {
+  text-align: center;
+}
+
+main #section4 .project-title h2 {
+  font-size: 2rem;
+}
+
+main #section4 .project-items {
+  width: 100%;
+  height: 80%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+}
+
+main #section4 .project-items .project {
+  width: 350px;
+}
+
+main #section4 .project-items .project img {
+  width: 100%;
+  border-radius: 5px;
+}
+
+main #section5 .contact-title {
+  text-align: center;
+}
+
+main #section5 .contact-title h2 {
+  font-size: 2rem;
+}
+
+main #section5 .contact-form {
+  width: 100%;
+  height: 85%;
+  padding-top: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+}
+
+main #section5 .contact-form .contact-form1 {
+  align-self: start;
+}
+
+main #section5 .contact-form .contact-form2 {
+  align-self: start;
+}
+
+main #section5 .contact-form .contact-form1 div {
+  padding: 10px;
+}
+main #section5 .contact-form input,
+textarea {
+  background-color: transparent;
+  width: 500px;
+  outline: none;
+  border: 1px solid var(--text-color);
+  padding: 10px;
+}
+
+main #section5 .contact-form input {
+}
+
+main #section5 .contact-form textarea {
+  height: 150px;
+}
+
+main #section5 .contact-form button {
+  padding: 10px;
+  margin-top: 10px;
+  margin-right: 5px;
+  background-color: var(--text-color);
+  outline: none;
+  border: 1px solid var(--text-color);
+  cursor: pointer;
+}
+
+main #section5 .contact-form button a {
+  text-decoration: none;
+  color: var(--primary-color);
+}
+
+main #section5 footer {
+  width: 100%;
+  padding: 10px;
+  background-color: var(--text-color);
+  text-align: center;
+}
+
+main #section5 footer p {
+  color: var(--primary-color);
 }
